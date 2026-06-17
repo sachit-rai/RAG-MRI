@@ -1,0 +1,98 @@
+{
+    "tumor_types": [
+        {
+            "name": "glioma",
+            "display_name": "Glioma",
+            "description": "Gliomas are the most common primary brain tumor, originating from glial cells (the supportive tissue of the brain and spinal cord). They are classified into four World Health Organization (WHO) grades (I-IV), with Grade IV (Glioblastoma, GBM) being the most aggressive and malignant form.",
+            "characteristics": [
+                "Arise from glial cells (astrocytes, oligodendrocytes)",
+                "Often malignant and infiltrative (grows into surrounding tissue)",
+                "Graded I to IV (GBM is Grade IV)"
+            ],
+            "treatment_options": [
+                "Maximal safe surgical resection",
+                "Concurrent radiation and chemotherapy (Temozolomide) for high-grade",
+                "Observation for certain low-grade tumors"
+            ],
+            "symptoms": [
+                "Severe, persistent headaches (worse in the morning)",
+                "New-onset seizures in adults",
+                "Progressive neurological deficits (weakness, cognitive decline)"
+            ],
+            "prognosis": "Highly variable based on WHO grade, patient age, and tumor genetics. Generally poor for Grade IV Glioblastoma."
+        },
+        {
+            "name": "meningioma",
+            "display_name": "Meningioma",
+            "description": "Meningiomas arise from the meninges—the protective membranes covering the brain and spinal cord. They are the most common type of primary brain tumor and are typically benign (WHO Grade I) and slow-growing. They rarely invade the brain but cause symptoms by compressing adjacent structures.",
+            "characteristics": [
+                "Originates from the dura mater/arachnoid lining",
+                "Usually benign (Grade I)",
+                "More common in women"
+            ],
+            "treatment_options": [
+                "Observation ('watch and wait') for small, asymptomatic tumors",
+                "Surgical resection",
+                
+                "Radiosurgery for residual or inoperable tumors"
+            ],
+            "symptoms": [
+                "Often asymptomatic, discovered incidentally",
+                "Headaches or focal seizures depending on location",
+                "Progressive weakness or sensory changes"
+            ],
+            "prognosis": "Excellent for Grade I tumors with complete surgical removal. Recurrence risk increases with Grade II/III."
+        },
+        {
+            "name": "pituitary_tumor",
+            "display_name": "Pituitary Tumor",
+            "description": "Pituitary tumors (adenomas) grow on the pituitary gland. They are almost always benign and are categorized as functional (secreting hormones) or non-functional. They can cause issues by disrupting hormone levels or physically compressing nerves.",
+            "characteristics": [
+                "Originates from the pituitary gland cells (adenomas)",
+                "Mostly benign (non-cancerous)",
+                "Classified by size (microadenoma <1cm, macroadenoma >1cm)"
+            ],
+            "treatment_options": [
+                "Medication (especially for Prolactinomas)",
+                "Transsphenoidal surgery (through the nose) for macroadenomas",
+                "Radiation therapy"
+            ],
+            "symptoms": [
+                "Vision loss (especially peripheral vision) due to optic chiasm compression",
+                "Hormonal symptoms (e.g., galactorrhea, Cushing's features)",
+                "Headaches"
+            ],
+            "prognosis": "Very good with appropriate management (medication/surgery). Prognosis is tied to managing vision/hormone function."
+        },
+        {
+            "name": "no_tumor",
+            "display_name": "No Tumor Detected",
+            "description": "This prediction indicates that the AI model did not detect any of the classified tumor types in the MRI scan. It is essential to understand that this is an AI screening result and **does not constitute a medical diagnosis**. Always follow up with a qualified healthcare professional.",
+            "characteristics": [
+                "AI output indicates strong alignment with healthy brain tissue.",
+                "Requires professional validation."
+            ],
+            "treatment_options": [
+                "N/A - Medical follow-up recommended."
+            ],
+            "symptoms": [
+                "N/A"
+            ],
+            "prognosis": "N/A - Follow-up with physician for definitive medical assessment."
+        }
+    ],
+    "general_information": {
+        "AI_Disclaimer": "AI analysis is a screening tool only. It must never replace the diagnosis of a licensed medical professional, such as a radiologist or neurosurgeon.",
+        "common_tumor_symptoms": [
+            "New onset or worsening severe headaches, especially upon waking.",
+            "Unexplained nausea and vomiting.",
+            "New-onset seizures or focal motor weakness.",
+            "Subtle changes in vision, speech, or cognitive function."
+        ],
+        "diagnostic_tools": [
+            "MRI (Magnetic Resonance Imaging) with contrast is the gold standard.",
+            "CT (Computed Tomography) scans are often used for initial assessment.",
+            "Biopsy is required for definitive pathological diagnosis."
+        ]
+    }
+}
